@@ -204,7 +204,7 @@ export const TopNavBar: React.FC<TopNavBarProps> = ({
             <span className="material-symbols-outlined text-[18px]">search</span>
           </button>
           <button className="w-7 h-7 flex justify-center items-center rounded hover:bg-[#37393d] text-[#8d90a2] hover:text-[#e1e2e7] transition-colors">
-            <span class="material-symbols-outlined text-[18px]">settings</span>
+            <span className="material-symbols-outlined text-[18px]">settings</span>
           </button>
           <button className="w-7 h-7 flex justify-center items-center rounded hover:bg-[#37393d] text-[#8d90a2] hover:text-[#e1e2e7] transition-colors">
             <span className="material-symbols-outlined text-[18px]">person</span>
