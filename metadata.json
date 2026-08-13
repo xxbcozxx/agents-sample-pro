@@ -1,0 +1,6 @@
+{
+  "name": "TradingView Chart Terminal",
+  "description": "A high-precision financial charting platform featuring interactive candlestick charts, technical indicators (RSI, MACD, MA), live watchlists, stock details, and drawing tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

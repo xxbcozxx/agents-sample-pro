@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+
+  .font-mono-numeric {
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  .font-headline {
+    font-family: 'Hanken Grotesk', sans-serif;
+  }
+}
+
+/* Custom scrollbar for data dense areas */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2e39;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #434656;
+}
+
+/* Grid background for financial charts */
+.chart-grid {
+  background-image: 
+    linear-gradient(to right, #242832 1px, transparent 1px),
+    linear-gradient(to bottom, #242832 1px, transparent 1px);
+  background-size: 50px 50px;
+  background-position: center center;
+}
+
+.chart-grid-dense {
+  background-image: 
+    linear-gradient(to right, #1d2028 1px, transparent 1px),
+    linear-gradient(to bottom, #1d2028 1px, transparent 1px);
+  background-size: 25px 25px;
+  background-position: center center;
+}
+
